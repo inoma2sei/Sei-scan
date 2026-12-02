@@ -1,7 +1,8 @@
 'use strict';
-// Sei Scan Web 2.9 — cache only the static app, never case inputs or camera frames.
-const VERSION = '2.9';
+// Sei Scan Web 3.0 — cache only the static app, never case inputs or camera frames.
+const VERSION = '3.0';
 const INDEX = new URL('index.html', self.registration.scope).href;
+const ASSETS = ['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(f=>new URL(f,self.registration.scope).href);
 const ROOT = new URL(self.registration.scope);
 const PREFIX = 'sei-scan-shell:' + self.registration.scope + ':';
 const CACHE = PREFIX + VERSION;
@@ -13,6 +14,10 @@ self.addEventListener('install', event => {
       throw new Error('App version does not match worker; retry after deployment.');
     }
     const cache = await caches.open(CACHE);
+    const assets = await Promise.all(ASSETS.map(async url=>{
+      const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw new Error('Static asset missing: '+url);return [url,r];
+    }));
+    for(const [url,r] of assets)await cache.put(url,r);
     await cache.put(INDEX, response);
     await self.skipWaiting();
   })());
@@ -29,13 +34,17 @@ self.addEventListener('message', event => {
   if (event.data?.type !== 'SEI_OFFLINE_STATUS' || !event.ports[0]) return;
   event.waitUntil((async () => {
     let cached = false;
-    try { cached = !!(await caches.match(INDEX,{cacheName:CACHE})); } catch (_) {}
+    try { cached = (await Promise.all([INDEX,...ASSETS].map(url=>caches.match(url,{cacheName:CACHE})))).every(Boolean); } catch (_) {}
     event.ports[0].postMessage({version:VERSION,cached});
   })());
 });
 self.addEventListener('fetch', event => {
   const request = event.request;
-  if (request.method !== 'GET' || request.mode !== 'navigate') return;
+  if (request.method !== 'GET') return;
+  if (ASSETS.includes(request.url)) {
+    event.respondWith((async()=> (await caches.match(request.url,{cacheName:CACHE})) || fetch(request))());return;
+  }
+  if(request.mode !== 'navigate')return;
   const url = new URL(request.url);
   if (url.origin !== ROOT.origin || ![ROOT.pathname,new URL(INDEX).pathname].includes(url.pathname)) return;
   // Network first for updates; fall back to the known versioned static shell.
