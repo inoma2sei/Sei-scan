@@ -1,6 +1,6 @@
 'use strict';
-// Sei Scan Web 3.7 — cache only the static app, never case inputs or camera frames.
-const VERSION = '3.7';
+// Sei Scan Web 3.7.1 — cache only the static app, never case inputs or camera frames.
+const VERSION = '3.7.1';
 const INDEX = new URL('index.html', self.registration.scope).href;
 const ASSETS = ['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(f=>new URL(f,self.registration.scope).href);
 const ROOT = new URL(self.registration.scope);
