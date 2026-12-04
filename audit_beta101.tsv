@@ -1,0 +1,62 @@
+﻿処方候補	持参薬ID	判定	照合側	変更	節	処方候補側URL	持参薬側URL
+クラリスロマイシン	ピモジド	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	エルゴタミン酒石酸塩・無水カフェイン・イソプロピルアンチピリン	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	ジヒドロエルゴタミン	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	スボレキサント	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	ダリドレキサント	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	ボルノレキサント	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071820
+クラリスロマイシン	ロミタピド	contra	両側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072129
+クラリスロマイシン	タダラフィル（アドシルカ）	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058177
+クラリスロマイシン	マシテンタン・タダラフィル	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071550
+クラリスロマイシン	チカグレロル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	イブルチニブ	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00066290
+クラリスロマイシン	イバブラジン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	ルラシドン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	アナモレリン	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069223
+クラリスロマイシン	フィネレノン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	イサブコナゾール	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071555
+クラリスロマイシン	ボクロスポリン	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071542
+クラリスロマイシン	マバカムテン	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071662
+クラリスロマイシン	アゼルニジピン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	オルメサルタン メドキソミル・アゼルニジピン	contra	両側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058294
+クラリスロマイシン	ロナファルニブ	contra	両側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071329
+クラリスロマイシン	タダラフィル	conditional	片側	更新	10.1 / 10.2	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	ベネトクラクス	conditional	片側	更新	10.1 / 10.2	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+クラリスロマイシン	コルヒチン	conditional	片側	更新	2.3 / 9.2.1 / 9.3.1 / 10.2	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00016704	
+ミコナゾール	ワルファリン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	ピモジド	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	キニジン	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	トリアゾラム	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	シンバスタチン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	アゼルニジピン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	オルメサルタン メドキソミル・アゼルニジピン	contra	両側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058294
+ミコナゾール	ニソルジピン	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	ブロナンセリン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	エルゴタミン酒石酸塩・無水カフェイン・イソプロピルアンチピリン	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	ジヒドロエルゴタミン	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	リバーロキサバン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	アスナプレビル	contra	片側	新規	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+ミコナゾール	ロミタピド	contra	両側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072129
+ミコナゾール	ルラシドン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059753	
+フルコナゾール	トリアゾラム	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	アゼルニジピン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	ブロナンセリン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	ルラシドン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	オルメサルタン メドキソミル・アゼルニジピン	contra	両側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058294
+フルコナゾール	ロミタピド	contra	両側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00072129
+フルコナゾール	エルゴタミン酒石酸塩・無水カフェイン・イソプロピルアンチピリン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	ジヒドロエルゴタミン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	キニジン	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	ピモジド	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	アスナプレビル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+フルコナゾール	ダクラタスビル・アスナプレビル・ベクラブビル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049553	
+ミダゾラム	リトナビル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	ロピナビル・リトナビル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	ホスアンプレナビル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	ダルナビル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	ダルナビル・コビシスタット	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	ダルナビル・コビシスタット・エムトリシタビン・テノホビルアラフェナミド	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	エルビテグラビル・コビシスタット・エムトリシタビン・テノホビルアラフェナミド	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	ニルマトレルビル・リトナビル	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	ロナファルニブ	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
+ミダゾラム	コビシスタット	contra	片側	更新	10.1	https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051314	
