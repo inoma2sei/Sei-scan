@@ -1,6 +1,6 @@
 'use strict';
-// Sei Scan Web beta-1.03 — cache only the static app, never case inputs or camera frames.
-const VERSION = 'beta-1.03';
+// Ikegami Scan Web beta-1.04 — cache only the static app, never case inputs or camera frames.
+const VERSION = 'beta-1.04';
 const INDEX = new URL('index.html', self.registration.scope).href;
 const ASSETS = ['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(f=>new URL(f,self.registration.scope).href);
 const ROOT = new URL(self.registration.scope);
@@ -57,7 +57,7 @@ self.addEventListener('fetch', event => {
       throw new Error('Server error');
     } catch (_) {
       const saved = await caches.match(INDEX,{cacheName:CACHE});
-      return saved || new Response('Sei Scan: オフライン用データがありません。通信を再開して開き直してください。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
+      return saved || new Response('Ikegami Scan: オフライン用データがありません。通信を再開して開き直してください。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
     } finally { clearTimeout(timer); }
   })());
 });
